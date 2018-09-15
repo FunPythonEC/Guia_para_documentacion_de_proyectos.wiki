@@ -1,19 +1,20 @@
-Esta guía demuestra como esta organizado el contenido de los repositorios de la comunidad FunPythonEc referente a los proyectos de python y micropython en los que colaboramos en conjunto. Estaríamos gustoso de recibir sus colaboraciones en el mismo formato que esta establecida en esta guía. 
+Esta guía demuestra como esta organizado el contenido de los repositorios de la comunidad FunPythonEc referente a los proyectos de python y micropython en los que colaboramos en conjunto. Estaríamos gustosos de recibir sus colaboraciones en el mismo formato que esta establecida en esta guía. 
 
 ### Sección <>code y sección <wiki>
 
 En la sección de <>code se instalaran todo los archivos fuentes relacionados al proyecto también se deberá colocar una descripción de los diferentes archivos fuentes, sus nombres, funcionalidad y otros detalles que se consideren importantes para el mejor entendimiento de cada uno de los archivos fuentes, dentro del archivo **readme**.
 En general debería colocar todos los archivos fuentes que se consideren necesarios, nuestros repositorios contienen por lo general los siguientes archivos fuentes.  
 
-- **ARCHIVO FUENTE DE DIAGRAMA ESQUEMÁTICO**
-        - Materiales
+- Archivo fuente del diagrama esquemático 
+    - Materiales
 	- Esquemático de conexión
-- **ARCHIVOS CÓDIGO FUENTE**
+
+- Archivos fuentes del código 
 	- Nombrar licencia
-	- Versión de software y hardware
-- **ARCHIVO LICENCIAS (USAR LICENCIA MIT PARA EL CÓDIGO)**
+	- Versión de software y hardware (para el caso del micropython)
+- Archivo licencias (usar licencia MIT para el código fuente)
 	- Especificar tipo de licencias
-- **ARCHIVO DETALLE DE LIBRERÍAS**
+- Archivo detalle de librerías 
 	- Origen de librerías
 	- Funcionamiento
 	- Breve documentación
