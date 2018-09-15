@@ -1,4 +1,3 @@
-## Guía para documentación de repositorios de la Comunidad FunPythonEC
 Esta guía demuestra como esta organizado el contenido de los repositorios de la comunidad FunPythonEc referente a los proyectos de python y micropython en los que colaboramos en conjunto. Estaríamos gustoso de recibir sus colaboraciones en el mismo formato que esta establecida en esta guía. 
 
 # Imagen ilustrativa de archivos para documentación de proyectos
