@@ -1,12 +1,27 @@
 Esta guía demuestra como esta organizado el contenido de los repositorios de la comunidad FunPythonEc referente a los proyectos de python y micropython en los que colaboramos en conjunto. Estaríamos gustoso de recibir sus colaboraciones en el mismo formato que esta establecida en esta guía. 
 
-# Imagen ilustrativa de archivos para documentación de proyectos
-![alt text](https://github.com/FunPythonEC/Guia_para_documentacion_de_proyectos/blob/master/Imagenes/WhatsApp%20Image%202018-09-11%20at%2013.07.05.jpeg)
+### Sección <>code y sección <wiki>
 
-# Descripción de contenido de cada archivo
-#### CONTENIDO DE ARCHIVOS
+En la sección de <>code se instalaran todo los archivos fuentes relacionados al proyecto también se deberá colocar una descripción de los diferentes archivos fuentes, sus nombres, funcionalidad y otros detalles que se consideren importantes para el mejor entendimiento de cada uno de los archivos fuentes, dentro del archivo **readme**.
+En general debería colocar todos los archivos fuentes que se consideren necesarios, nuestros repositorios contienen por lo general los siguientes archivos fuentes.  
+
+**ARCHIVO FUENTE DE DIAGRAMA ESQUEMÁTICO**
+	- Materiales
+	- Esquemático de conexión
+**ARCHIVOS CÓDIGO FUENTE**
+	- Nombrar licencia
+	- Versión de software y hardware
+**ARCHIVO LICENCIAS (USAR LICENCIA MIT PARA EL CÓDIGO)**
+	- Especificar tipo de licencias
+**ARCHIVO DETALLE DE LIBRERÍAS**
+	- Origen de librerías
+	- Funcionamiento
+	- Breve documentación
+
+
+En la sección <wiki> se expondrá todo los detalles de contenido relacionados al desarrollo como se muestra en el siguiente descripción: 
 ____________
-1. **Contenido en la Wiki**
+**Contenido en la Wiki**
 	- 1.1. Título de proyecto
 	- 1.2. Motivación de proyecto (Aquí puedes explicar las razones u objetivos que te llevaron a desarrollar este proyecto)
 	- 1.3. Descripción 
@@ -15,18 +30,7 @@ ____________
 		- 1.4.1. Diagrama general
 		- 1.4.2. Citas o referencias
 	- 1.5. Licencia CC
-2. **ARCHIVO DIAGRAMA ESQUEMÁTICO**
-	- 2.1. Materiales
-	- 2.2. Esquemático de conexión
-3. **ARCHIVOS CÓDIGO FUENTE**
-	- 3.1. Nombrar licencia
-	- 3.2. Versión de software y hardware
-4. **ARCHIVO LICENCIAS (USAR LICENCIA MIT PARA EL CÓDIGO)**
-	- 4.1. Especificar tipo de licencias
-5. **ARCHIVO DETALLE DE LIBRERÍAS**
-	- 5.1. Origen de librerías
-	- 5.2. Funcionamiento
-	- 5.3. Breve documentación
+
 
 LICENCIA
 =================================
