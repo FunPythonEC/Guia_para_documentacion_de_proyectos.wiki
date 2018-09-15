@@ -5,15 +5,15 @@ Esta guía demuestra como esta organizado el contenido de los repositorios de la
 En la sección de <>code se instalaran todo los archivos fuentes relacionados al proyecto también se deberá colocar una descripción de los diferentes archivos fuentes, sus nombres, funcionalidad y otros detalles que se consideren importantes para el mejor entendimiento de cada uno de los archivos fuentes, dentro del archivo **readme**.
 En general debería colocar todos los archivos fuentes que se consideren necesarios, nuestros repositorios contienen por lo general los siguientes archivos fuentes.  
 
-**ARCHIVO FUENTE DE DIAGRAMA ESQUEMÁTICO**
-	- Materiales
+- **ARCHIVO FUENTE DE DIAGRAMA ESQUEMÁTICO**
+        - Materiales
 	- Esquemático de conexión
-**ARCHIVOS CÓDIGO FUENTE**
+- **ARCHIVOS CÓDIGO FUENTE**
 	- Nombrar licencia
 	- Versión de software y hardware
-**ARCHIVO LICENCIAS (USAR LICENCIA MIT PARA EL CÓDIGO)**
+- **ARCHIVO LICENCIAS (USAR LICENCIA MIT PARA EL CÓDIGO)**
 	- Especificar tipo de licencias
-**ARCHIVO DETALLE DE LIBRERÍAS**
+- **ARCHIVO DETALLE DE LIBRERÍAS**
 	- Origen de librerías
 	- Funcionamiento
 	- Breve documentación
