@@ -21,16 +21,15 @@ En general debería colocar todos los archivos fuentes que se consideren necesar
 
 En la sección <wiki> se expondrá todo los detalles de contenido relacionados al desarrollo como se muestra en el siguiente descripción: 
 ____________
-**Contenido en la Wiki**
-	- 1.1. Título de proyecto
-	- 1.2. Motivación de proyecto (Aquí puedes explicar las razones u objetivos que te llevaron a desarrollar este proyecto)
-	- 1.3. Descripción 
-		- 1.3.1. Mencionar uso y autor de librerías externas o terceros
-	- 1.4. Procedimiento (explicar los pasos para ensamblar el proyecto)
-		- 1.4.1. Diagrama general
-		- 1.4.2. Citas o referencias
-	- 1.5. Licencia CC
-
+- **Contenido en la Wiki**
+	- Título de proyecto
+	- Motivación de proyecto (Aquí puedes explicar las razones u objetivos que te llevaron a desarrollar este proyecto)
+	- Descripción 
+		- Mencionar uso y autor de librerías externas o terceros
+	- Procedimiento (explicar los pasos para ensamblar el proyecto)
+		- Diagrama general
+		- Citas o referencias
+	- Licencia CC
 
 LICENCIA
 =================================
