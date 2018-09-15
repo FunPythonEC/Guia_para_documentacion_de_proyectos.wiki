@@ -1,10 +1,11 @@
-# Guía para documentación para proyectos FunPythonEC
+## Guía para documentación de repositorios de la Comunidad FunPythonEC
+Esta guía demuestra como esta organizado el contenido de los repositorios de la comunidad FunPythonEc referente a los proyectos de python y micropython en los que colaboramos en conjunto. Estaríamos gustoso de recibir sus colaboraciones en el mismo formato que esta establecida en esta guía. 
 
 # Imagen ilustrativa de archivos para documentación de proyectos
 ![alt text](https://github.com/FunPythonEC/Guia_para_documentacion_de_proyectos/blob/master/Imagenes/WhatsApp%20Image%202018-09-11%20at%2013.07.05.jpeg)
 
 # Descripción de contenido de cada archivo
-### CONTENIDO DE ARCHIVOS
+#### CONTENIDO DE ARCHIVOS
 ____________
 1. **Contenido en la Wiki**
 	- 1.1. Título de proyecto
